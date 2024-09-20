@@ -35,11 +35,17 @@ Noa and I had a brainstorming session where we bounced a bunch of ideas off of e
 <img width="727" alt="Screenshot 2024-09-20 at 12 49 18 PM" src="https://github.com/user-attachments/assets/e85d773c-823f-413f-b908-839453f6685a">
 <img width="649" alt="Screenshot 2024-09-20 at 12 49 27 PM" src="https://github.com/user-attachments/assets/7064157e-ed3f-4468-a0be-5bc8bd451336">
 <img width="697" alt="Screenshot 2024-09-20 at 12 49 43 PM" src="https://github.com/user-attachments/assets/01f25aa3-e947-4409-a5b0-95ee8e5fe669">
+
 It's a design solution to a problem of "how to save" where is a player "safe" in a hostile world? In which many games have explored this in interesting ways, where to put these spaces (just along a path? is it somewhere you teleport to(elden ring/bloodeborne), is it just within the menu where you pause time?) and how to interact with save states (is it an object you touch? (ffantasy) Do you need ink and a typewriter? (res evil) is it just all together invisible? (autosave features))...What prevents a giant flying creature from flying over to the save space tile on the map? There's some unspoken magical lore about a "safe" area and we want to explore a sort of "anti-matter" "reversed" "intangible" "otherworldly" "upside down-ness" "beneath-ness" of the feeling of a safe area in these games, but how they could be hostile in their own way maybe...?? hmmmm...
+
 ![image](https://github.com/user-attachments/assets/5919cf11-d763-4619-ac85-7e2fe95cf610)
+
 ![image](https://github.com/user-attachments/assets/3c77c284-8b92-4d93-a027-8416e1abcd41)
+
 ![image](https://github.com/user-attachments/assets/6a698e22-4893-4abe-8a3a-dddfa07da68f)
+
 ![image](https://github.com/user-attachments/assets/2c821829-c3d1-4c36-a3c2-7efa81e14681)
+
 ![image](https://github.com/user-attachments/assets/483049b0-6813-4566-a131-16e23ae9ea77)
 
 We landed on this as our creative challenge:  How can we make a fantasy inspired, speculative surrealist game that focuses on the ordinary, slice of life aspects of extraordinary rpg-esque heroes, using vignettes to do so?
