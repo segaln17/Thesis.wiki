@@ -4,6 +4,6 @@
 ** https://github.com/segaln17/Thesis/wiki[Home]
 * Noa's Diary
 ** https://github.com/segaln17/Thesis/wiki/Noa-Entry-01[Noa Entry 01]
-** https://github.com/segaln17/Thesis/wiki/Noa-Entry-02:-version-control-is-my-enemy
+** https://github.com/segaln17/Thesis/wiki/Noa-Entry-02:-version-control-is-my-enemy[Noa Entry 02]
 * Nichole's Diary
 ** https://github.com/segaln17/Thesis/wiki/Nichole-Entry-01~September-20th,-2024[Nichole Entry 01]
