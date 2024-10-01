@@ -4,14 +4,8 @@ Things I have learned this week in my programming adventures:
 
 * When using a new version control tool (Glint), remember to fetch from Origin EVERY TIME before starting anything new! I have muscle memory from Github Desktop that I don't yet with Glint, but it's the little things I have to remember to practice so they too become muscle memory.
 * I am capable of creating a preliminary dialogue system out of scriptable objects, sprites, a simple collider interaction, and a coroutine! Which feels very freeing as someone who has historically struggled with programming or being able to visualize how to code something. Being able to break a mechanical challenge into actionable steps that I could imagine how to implement was very empowering!
+The next steps with this are to implement strings in the scriptable objects instead of sprites and experimenting with that for clarity's sake over sprites. But first and foremost: it works!
 * If github seemingly deletes all the work I have done, it probably didn't and is probably hiding it somewhere (like it did with this very entry!)
-
-
-What I accomplished this week:
-
-* Made a functional, very scrappy preliminary dialogue system out of scriptable objects and sprites. The next steps with this are to implement strings in the scriptable objects instead of sprites and experimenting with that for clarity's sake over sprites!
-* Watched _the Green Knight_ which was very good and inspired me in thinking about the tone/backstory vibes for the Cleric character (more on her later...)
-* Finished reading _Castle of Crossed Destinies_ and started _Seiobo There Below_
 
 Media engaged with this week:
 
