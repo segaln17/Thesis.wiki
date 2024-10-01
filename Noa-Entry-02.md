@@ -10,7 +10,15 @@ Things I have learned this week in my programming adventures:
 What I accomplished this week:
 
 * Made a functional, very scrappy preliminary dialogue system out of scriptable objects and sprites. The next steps with this are to implement strings in the scriptable objects instead of sprites and experimenting with that for clarity's sake over sprites!
-* Watched _the Green Knight_ which was very good and inspired me in thinking about the tone/backstory vibes for the Cleric character
+* Watched _the Green Knight_ which was very good and inspired me in thinking about the tone/backstory vibes for the Cleric character (more on her later...)
 * Finished reading _Castle of Crossed Destinies_ and started _Seiobo There Below_
 
-I'll add more to this later probably 
+Media engaged with this week:
+
+Games: _Anthology of the Killer_ (finished, LOVED, taking a lot of inspiration from in themes, tone, and dialogue system structure), _Hades_ (more for fun than anything else)
+
+Movies: _the Green Knight_ (LOVED, extremely inspiring with regard to tone and mood, as well as the traditional fantasy theming. There's a lot here that has been very useful in thinking about the Cleric character!)
+
+Books: _The Castle of Crossed Destinies_, _Seiobo There Below_ (begun), _Thirsty Mermaids_ (graphic novel, just for fun but also interesting take on mundane lives of fantastical characters), _Highly Suspicious and Unfairly Cute_ (started, just for fun :) )
+
+I'll add more to this later!
