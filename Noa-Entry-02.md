@@ -7,7 +7,7 @@ Things I have learned this week in my programming adventures:
 The next steps with this are to implement strings in the scriptable objects instead of sprites and experimenting with that for clarity's sake over sprites. But first and foremost: it works!
 * If github seemingly deletes all the work I have done, it probably didn't and is probably hiding it somewhere (like it did with this very entry!)
 
-Media engaged with this week:
+Media engaged with this past week:
 
 Games: _Anthology of the Killer_ (finished, LOVED, taking a lot of inspiration from in themes, tone, and dialogue system structure), _Hades_ (more for fun than anything else)
 
