@@ -30,3 +30,7 @@ We've decided that while the cutscenes and dialogue between primary characters w
 3. Current challenge regarding the song functionality: we want to be able to change octaves based on some kind of mouse input, but the scrollwheel on the mouse only works to change octaves when the singing key is pressed repeatedly while scrolling. We plan to brainstorm how to fix this in the coming days!
 4. Probably the most important of these but I wrote them in no particular order so I forgot to mention it until now: WE HAVE AN ADVISOR! Lawra has agreed to advise us, which is very exciting!!!!
 5. I've begun making an interactive map prototype in Inform 7 to get a rough estimate of the scope of our world as it will exist in the game. We're scoping down, and while we have quite a few areas still, we're feeling good about the size so far!
+
+I have not read any new books this week... HOWEVER! Nichole and I watched the first two episodes of _Over the Garden Wall_ together over the weekend while we took a break from working, and I remembered how influenced by that show I am as a designer and writer. Its approach to storytelling in a super concise format (each episode only being 10 minutes, and there being only 10 of them) and its folkloric, unsettling themes and motifs has always been a huge inspiration for me as a writer, and watching the show again made me realize how I've been following its lead with regard to dialogue in my approach for our project.
+
+More on THAT later! For real this time!
