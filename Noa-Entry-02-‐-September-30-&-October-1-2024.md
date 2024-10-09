@@ -1,3 +1,5 @@
+### This is a very technical, more diary-like entry chronicling some of my programming trials and tribulations, as well as the media I engaged with last week!
+
 Ok so we had some hiccups but everything's okay now, my computer is not my enemy, and we move onwards and upwards!
 
 Things I have learned this week in my programming adventures:
@@ -17,5 +19,14 @@ Books: _The Castle of Crossed Destinies_, _Seiobo There Below_ (begun), _Thirsty
 
 I'll add more to this later!
 
-[OCTOBER 8th UPDATE]
-I did not add to this later.
+## [OCTOBER 8th UPDATE]
+I did not add to this later. HOWEVER!
+
+IMPORTANT OCTOBER 8TH UPDATES:
+
+1. I am getting used to version control, and feeling fairly confident about my programming! The dialogue system is still going strong (relatively, with some slight hiccups here and there). I've even added some dialogue colliders to some of the plant life, to contribute to the unsettling nature vs vestiges of civilization themes that we'll be exploring! (More on this in my next entry, which WILL be about the world or characters. It WILL.)
+We've decided that while the cutscenes and dialogue between primary characters will be implemented into Yarn Spinner, we'll be using my scrappy little collider-based dialogue system for ambient dialogue when moving around the overworld! 
+2. We've been getting our playable prototype ready for the in-class playtest in front of faculty this Thursday (2 days from now). Our current prototype includes: a short introductory sequence; an overworld environment with ambient dialogue; visual test elements to convey mood and aesthetic; camera switch functions (both between 1st and 3rd person POV and between select characters within a certain radius); singing functionality; a basic collection mechanic; and a cyanotype painting and arrangement minigame.
+3. Current challenge regarding the song functionality: we want to be able to change octaves based on some kind of mouse input, but the scrollwheel on the mouse only works to change octaves when the singing key is pressed repeatedly while scrolling. We plan to brainstorm how to fix this in the coming days!
+4. Probably the most important of these but I wrote them in no particular order so I forgot to mention it until now: WE HAVE AN ADVISOR! Lawra has agreed to advise us, which is very exciting!!!!
+5. I've begun making an interactive map prototype in Inform 7 to get a rough estimate of the scope of our world as it will exist in the game. We're scoping down, and while we have quite a few areas still, we're feeling good about the size so far!
