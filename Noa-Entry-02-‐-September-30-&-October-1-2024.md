@@ -16,3 +16,6 @@ Movies: _the Green Knight_ (LOVED, extremely inspiring with regard to tone and m
 Books: _The Castle of Crossed Destinies_, _Seiobo There Below_ (begun), _Thirsty Mermaids_ (graphic novel, just for fun but also interesting take on mundane lives of fantastical characters), _Highly Suspicious and Unfairly Cute_ (started, just for fun :) )
 
 I'll add more to this later!
+
+[OCTOBER 8th UPDATE]
+I did not add to this later.
