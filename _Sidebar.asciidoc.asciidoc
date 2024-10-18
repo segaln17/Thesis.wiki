@@ -9,4 +9,4 @@
 * Nichole's Diary
 ** https://github.com/segaln17/Thesis/wiki/Nichole-Entry-01~September-20th,-2024[Nichole Entry 01]
 ** https://github.com/segaln17/Thesis/wiki/Nichole-Entry-02-%E2%80%90-Oct.-18th-Part-1~Art-Direction-&-Established-Workflows[Nichole Entry 02]
-** https://github.com/segaln17/Thesis/wiki/Nichole-Entry-03-%E2%80%90-Oct.-18th-Part-2~The-Fighter's-Mini%E2%80%90Games-&-Phoebe's-verb-Creation-&-First-Playtest[Nichole Entry 03]
+** https://github.com/segaln17/Thesis/wiki/Nichole-Entry-03[Nichole Entry 03]
