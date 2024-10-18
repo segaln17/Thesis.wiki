@@ -52,11 +52,11 @@ I also started thinking about Flora and trees specifically as they are huge asse
 
 <img width="190" alt="Screenshot 2024-10-05 at 5 29 37 PM" src="https://github.com/user-attachments/assets/c95a4120-337d-49ac-8ee8-498a15083f1e">
 
+![plant3d02](https://github.com/user-attachments/assets/4b2d4a3e-550a-4115-a5d6-63c47d1c6de6)
+
 <img width="515" alt="Screenshot 2024-09-19 at 3 13 50 PM" src="https://github.com/user-attachments/assets/293cbc11-b00e-4628-82d5-666ba5890f2a">
 
 <img width="569" alt="Screenshot 2024-09-29 at 12 35 40 AM" src="https://github.com/user-attachments/assets/410d6353-7e0c-41f7-be67-08dc90c04aed">
-
-![plant3d02](https://github.com/user-attachments/assets/4b2d4a3e-550a-4115-a5d6-63c47d1c6de6)
 
 <img width="913" alt="Screenshot 2024-09-29 at 12 35 31 AM" src="https://github.com/user-attachments/assets/6731e5ac-58d0-4db8-855e-1de55106d74d">
 
